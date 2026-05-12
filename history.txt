@@ -1,0 +1,457 @@
+    1  sudo apt-get install openssh-server
+    2  pwd
+    3  u name -a
+    4  uname -a
+    5  whoami
+    6  clear
+    7  pwd
+    8  history
+    9  ld
+   10  history
+   11  vi hello.txt
+   12  pwd
+   13  history
+   14  1
+   15  uname -a
+   16  ld
+   17  history
+   18  whoami
+   19  pwd
+   20  vi hello.txt
+   21  ls
+   22  vi hello
+   23  ls
+   24  vi Htst.py
+   25  ls
+   26  touch foo.txt
+   27  ls *.txt
+   28  rm *.txt
+   29  ls
+   30  touch foo.txt
+   31  ls
+   32  touch foo.txt
+   33  vi foo.txt
+   34  touch foo.txt
+   35  ls
+   36  ls *.txt
+   37  rm *.txt
+   38  ls
+   39  rm *.py
+   40  ls
+   41  rm *.hello
+   42  rm hello
+   43  ls
+   44  rm *
+   45  ls
+   46  clear
+   47  ls
+   48  vi hello.txt
+   49  cat hello.txt 
+   50  cat hello.txt new_hello.txt
+   51  ls
+   52  cp hello.txt new_hello.txt
+   53  ls
+   54  clear
+   55  vi new_hello.txt 
+   56  mv hello.txt demo.txt
+   57  ls
+   58  history
+   59  clear
+   60  ls
+   61  cat demo.txt >> rfile.txt
+   62  ls
+   63  cat rfile.txt 
+   64  cat demo.txt
+   65  cat new_hello.txt 
+   66  cat demo.txt >> rfile.txt 
+   67  cat rfile.txt
+   68  echo "srinivas"
+   69  echo "srinivas" >> rfile.txt 
+   70  cat rfile.txt 
+   71  echo "srinivas" >> rfile.txt 
+   72  cat rfile.txt 
+   73  ls
+   74  rm *
+   75  rm *.hello.txt
+   76  rm hello.txt
+   77  vi hello.txt
+   78  cp hello.txt
+   79  ls
+   80  cp hello.txt new_hello.txt
+   81  ls
+   82  cat hello.txt >> new_hello.txt 
+   83  ls
+   84  cat new_hello.txt 
+   85  ls
+   86  vi hello.txt
+   87  vi demo
+   88  history
+   89  ls
+   90  rm *.txt
+   91  ls
+   92  cat hello.txt << rfile.txt
+   93  ls
+   94  clear
+   95  ls
+   96  cat hello.txt >> rfile.txt
+   97  ls
+   98  cat rfile.txt 
+   99  touch demo.txt
+  100  ls
+  101  vi demo.txt 
+  102  echo "srinivas"
+  103  echo "srinivas" >> rfile.txt 
+  104  cat rfile.txt 
+  105  history >> history.txt
+  106  ls
+  107  vi history.txt
+  108  clear
+  109  cd
+  110  ls cd
+  111  clear
+  112  ls data
+  113  raw *
+  114  ls
+  115  ls cd
+  116  cd data
+  117  pwd
+  118  cd
+  119  pwd
+  120  history
+  121  cd
+  122  pwd
+  123  ls
+  124  cd
+  125  ls
+  126  pwd
+  127  cd data 
+  128  ls
+  129  cd
+  130  cat /home/srinivas/Htest.py
+  131  cd
+  132  ls
+  133  cat /home/srinivas/history.txt 
+  134  vi /home/srinivas/demo.txt 
+  135  cat /home/srinivas/demo.txt 
+  136  vi ~/demo.txt 
+  137  cd data
+  138  vi demo.txt
+  139  cd
+  140  mkdir demo
+  141  ls
+  142  cd
+  143  ls
+  144  cd data
+  145  ls
+  146  pwd
+  147  cd
+  148  cd data
+  149  vi ~/hello.txt 
+  150  cat hello
+  151  cat hello.txt
+  152  vi hello.txt
+  153  cd
+  154  mkdir demo
+  155  mkdir -p abc/demo/test
+  156  ls
+  157  cd abc
+  158  cd demo
+  159  cd test
+  160  pwd
+  161  clear
+  162  history
+  163  history >> history.txt
+  164  cat history.txt 
+  165  cd ..
+  166  pwd
+  167  cd demo
+  168  ls
+  169  cd test
+  170  cd..
+  171  cd ..
+  172  cd abc/demo/test/
+  173  cd ../../
+  174  clear
+  175  cd -
+  176  touch test.txt
+  177  ls
+  178  cat touch.txt
+  179  cat test.txt 
+  180  cd
+  181  cd -
+  182  cd
+  183  ls
+  184  ls -lstr
+  185  ls -a
+  186  ls -lstr
+  187  ls -a
+  188  vi .hello
+  189  pwd
+  190  ls -a
+  191  vi .hello.txt
+  192  cat .hello.txt 
+  193  ls
+  194  ls -a
+  195  vi .bashrc 
+  196  source .bashrc
+  197  python --version
+  198  python3 --version
+  199  vi ~/bashrc
+  200  pwd
+  201  ls
+  202  ls -lstr
+  203  clear
+  204  ls
+  205  ls -a
+  206  vi .bashrc
+  207  source .bashrc 
+  208  . .bashrc
+  209  ls *.py
+  210  vi test.py
+  211  ls
+  212  cd
+  213  ls
+  214  ls -a
+  215  touch test1.py
+  216  ls -a
+  217  ls *.py
+  218  ls demo*
+  219  hostname
+  220  whoami 
+  221  pwd
+  222  link
+  223  mkdir link
+  224  cd link
+  225  echo "hello linux" >> original.txt
+  226  ls
+  227  cat original.txt 
+  228  ls -lstr
+  229  ls 
+  230  cd link
+  231  ls
+  232  orginal.txt
+  233  cat original.txt 
+  234  ls -lst
+  235  ln original.txt team2_data.txt
+  236  ls -lst
+  237  cd
+  238  ls -lst
+  239  cd abc
+  240  ls -lst
+  241  cd demo
+  242  ls -lst
+  243  cd test/
+  244  ls -lst
+  245  cd
+  246  cd link
+  247  ls
+  248  echo "last" >> original.txt 
+  249  cat team2_data.txt 
+  250  rm original.txt 
+  251  cat team2_data.txt 
+  252  rm team2_data.txt 
+  253  clear 
+  254  ls
+  255  echo "soft link" >> original.txt
+  256  ln -s original.txt >> new_data.txt
+  257  ln -s original.txt new_data.txt 
+  258  ls
+  259  rw new_data.txt 
+  260  ls
+  261  rw *.
+  262  rm new_data.txt 
+  263  l -s original.txt new_data.txt
+  264  cat original .txt
+  265  clear 
+  266  ls
+  267  rm *.
+  268  rm *
+  269  ls
+  270  clear 
+  271  echo "soft link" >> original.txt
+  272  ls
+  273  ln -s original.txt newdata.txt
+  274  ls -lstr
+  275  echo "soft link 2" >> newdata.txt 
+  276  cat original.txt 
+  277  rm original.txt 
+  278  cat newdata.txt 
+  279  clear 
+  280  cd
+  281  cd abc/demo/test/
+  282  cd
+  283  cd link
+  284  ls
+  285  ls -lstr
+  286  rm *
+  287  echo "hiihihihihi" >> original.txt
+  288  ln original.txt new.txt
+  289  ls -lstr
+  290  ln -s original.txt newdata.txt
+  291  ls -lstr
+  292  cd
+  293  ls *.py
+  294  ls test*'
+  295  ls test*
+  296  history >> history.txt 
+  297  vi history.txt 
+  298  cd
+  299  pwd
+  300  cd /home/srinivas/abc/demo/test/
+  301  cd
+  302  alias sri = "/home/srinivas/abc/demo/test/"
+  303  alias sri="/home/srinivas/abc/demo/test/"
+  304  sri
+  305  sri 
+  306  pwd
+  307  alias sri="/home/srinivas/abc/demo/test/"
+  308  alias sri
+  309  cd
+  310  lss -lstr
+  311  ls -lstr
+  312  cd abc/demo/test/
+  313  alias sri="abc/demo/test/"
+  314  cd
+  315  sri
+  316  cd 
+  317  pwd 
+  318  cd /home/srinivas/abc/demo/test/
+  319  cd
+  320  alias john="/home/srinivas/abc/demo/test/"
+  321  john
+  322  alias john="cd /home/srinivas/abc/demo/test/"
+  323  john
+  324  pwd
+  325  john
+  326  alias sri="/home/srinivas/abc/demo/test/"
+  327  sri
+  328  alias sri="cd /home/srinivas/abc/demo/test/"
+  329  sri
+  330  ls -a
+  331  cd
+  332  ls -a
+  333  vi .bashrc
+  334  source .bashrc
+  335  . .bashrc
+  336  sri
+  337  cd
+  338  vi data_proccessing.py
+  339  python3 data_proccessing.py 
+  340  cd
+  341  ls -lstr
+  342  nohup python3 data_proccessing.py >>  data_proccessing.log &
+  343  top
+  344  ps
+  345  ps -aux
+  346  cat data_proccessing.log
+  347  tail -f data_proccessing.log 
+  348  cd
+  349  ls
+  350  cat data_proccessing.log
+  351  clear
+  352  ps -aux
+  353  s
+  354  ls
+  355  vi data_proccessing.py
+  356  ls
+  357  ls -a
+  358  vi .hi.txt
+  359  ls
+  360  ls -a
+  361  cat .hi.txt
+  362  sri
+  363  cd
+  364  rm data_proccessing.log
+  365  ls 
+  366  nohup python3 data_proccessing.py >> data_proccessing.log &
+  367  clear
+  368  top
+  369  ps
+  370  clear 
+  371  ps -aux
+  372  tail -f data.proccessing.log
+  373  ls
+  374  cat data_proccessing.log
+  375  cat data_proccessing.py
+  376  python3 data_proccessing.py 
+  377  rm data_proccessing.log
+  378  nohup python3 data_proccessing.py >> data_proccessing.log &
+  379  cat data_proccessing.log
+  380  vi data_proccessing.log
+  381  history 
+  382  cat data_proccessing.py
+  383  nohup python3 -u data_proccessing.py >> data_proccessing.log &
+  384  cat data_proccessing.log
+  385  tail -f data_proccessing.log
+  386  tail -13 data_proccessing.log
+  387  ps -aux
+  388  kill -9 699
+  389  kill -9 626
+  390  kill -9 497
+  391  ps -aux
+  392  ps
+  393  top
+  394  clear 
+  395  nohup python3 data_proccessing.py >>  data_proccessing.log &
+  396  ps -aux
+  397  clear
+  398  ps -aux | grep data_processing.py
+  399  cd
+  400  ps -aux
+  401  nohup python3 data_proccessing.py >>  data_proccessing.log &
+  402  ps 
+  403  ps -aux
+  404  ps -aux | grep data_proccessing.py
+  405  kill -9 436
+  406  tail -f data_proccessing.log
+  407  ls
+  408  cat data_proccessing.log
+  409  rm * data_proccessing.log
+  410  rm data_proccessing.log
+  411  ls
+  412  ls -lstr
+  413  cd
+  414  ls
+  415  cd
+  416  ls -a
+  417  ls
+  418  vi data_processing.py
+  419  python3 data_processing.py 
+  420  nohup python3 data_processing.py >> data_processing.log
+  421  nohup python3 data_processing.py >> data_processing.log &
+  422  ps
+  423  ps -aux
+  424  kill -9 1648
+  425  ps -aux
+  426  top
+  427  ps
+  428  nohup python3 data_processing.py >> data_processing.log &
+  429  ps
+  430  ps -aux | greg data_processing.log
+  431  ps -aux | grep data_processing.log
+  432  ps -aux | grep data_processing
+  433  tail -f data_processing.log
+  434  clear 
+  435  ls
+  436  rm data_processing.log
+  437  ls
+  438  clear
+  439  wget "https://www.google.com/imgres?q=linux%20images&imgurl=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F35%2FTux.svg&imgrefurl=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FLinux&docid=JxAKWfRo80kraM&tbnid=8m_hENU6UM2XiM&vet=12ahUKEwjjs7fwu7OUAxXeSGwGHTQcBq0QnPAOegQIGxAB..i&w=675&h=800&hcb=2&ved=2ahUKEwjjs7fwu7OUAxXeSGwGHTQcBq0QnPAOegQIGxAB"
+  440  ls -lstr
+  441  rm 'imgres?q=linux images&imgurl=https:%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F35%2FTux.svg&imgrefurl=https:%2F%2Fen.wikipedia.org%2Fwiki%2FLinux&docid=JxAKWfRo80kraM&tbnid=8m_hENU6UM2XiM&vet=12ahUKEwjjs7fwu7OUAxXeSGwGHTQcBq0'
+  442  ls -lstr
+  443  wget "https://i.redd.it/l7hn0bm9nom71.jpg"
+  444  ls -lstr
+  445  vi l7hn0bm9nom71.jpg
+  446  clear 
+  447  df -h
+  448  ls -lstr
+  449  du -sh l7hn0bm9nom71.jpg
+  450  du
+  451  clear
+  452  sudo apt-get install zip
+  453  sudo apt-get update zip
+  454  ls -R
+  455  ls -r
+  456  clear 
+  457  history >> history.txt
